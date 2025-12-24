@@ -1,0 +1,27 @@
+.c1{
+    display: flex;
+    background-color:rgb(240, 207, 207);
+    max-width: 300px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-family: sans-serif;
+    padding: 23px;
+    margin:20px;
+    text-align: center;
+    display: inline-block;
+    align-items:center;
+    
+
+}
+.c1 img{
+    width: 250px;
+    height: 300px;
+    border-radius: 5px;
+
+}
+.text-waring{
+    color:yellow;
+    font-size: 20px;
+    margin: 2px;
+}
+

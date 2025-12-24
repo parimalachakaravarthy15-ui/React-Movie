@@ -1,0 +1,27 @@
+.nav{
+  list-style-type: none;
+  background-color: black;
+  display: flex;
+  justify-content: left;
+
+}
+.he1{
+  display :flex;
+  color:white;
+  margin-right: 750px;
+  
+}
+.list{
+  display:flex;
+  gap:40px;
+  padding-top: 10px; 
+  font-size: 20px;
+}
+.btn1{
+  color: white;
+  border-radius: 10px;
+  background-color: blue;
+   margin-left: 70px;
+  font-size: 20px;
+
+}
